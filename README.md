@@ -1,10 +1,12 @@
 <div align="center"><!-- Animated 3D-Style Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:064e3b,70:10b981,100:0ea5e9&height=230&section=header&text=HumanPressureChess&fontSize=58&fontColor=f8fafc&fontAlignY=38&desc=PeakHumanNet%20v9.0%20Sky%20%E2%80%A2%20AI%20Human-Move%20Predictor%20%26%20Pro%20Game%20Review%20Studio&descSize=18&descAlignY=62&animation=twinkling" width="100%" alt="HumanPressureChess Banner" /><br /><!-- Animated Typing Tagline -->
-<a href="#-live-features">
+<a href="https://chess-ebon-ten.vercel.app/">
+<img src="./banner.svg" width="100%" alt="HumanPressureChess — PeakHumanNet v9.0 Sky Banner" />
+</a><br /><!-- Animated Typing Tagline -->
+<a href="https://chess-ebon-ten.vercel.app/">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=900&color=10B981&center=true&vCenter=true&width=780&lines=%E2%99%9A+Predicts+What+HUMANS+Actually+Play+Under+Clock+Pressure;%F0%9F%A7%A0+PeakHumanNet+v9.0+Sky+%E2%80%A2+89.9%25+Unseen+Hybrid+Top-5+Accuracy;%E2%9A%A1+Zero+Backend+%E2%80%A2+Single-File+HTML+%E2%80%A2+Stockfish+MultiPV-8+%2B+Syzygy+7pc;%F0%9F%8E%AF+Lichess%2FChess.com-Grade+Game+Review+in+Under+3+Seconds" alt="Typing SVG" />
 </a><br /><!-- 3D Glossy Status Badges --><br /><!-- Quick Navigation Bar -->
 <h4>
-<a href="#-live-demo--1-click-deploy">🚀 Live Deploy</a>
+<a href="https://chess-ebon-ten.vercel.app/">🚀 Live App</a>
 &nbsp;·&nbsp;
 <a href="#-why-humanpressurechess">🧠 Why This Exists</a>
 &nbsp;·&nbsp;
@@ -14,17 +16,13 @@
 &nbsp;·&nbsp;
 <a href="#-keyboard-shortcuts">⌨️ Shortcuts</a>
 </h4><br /><!-- Call-to-Action Launch Buttons -->
-<a href="https://YOUR-LIVE-DEMO-URL.netlify.app/">
-<img src="https://img.shields.io/badge/%E2%96%B6%20LAUNCH%20LIVE%20APP-OPEN%20IN%20BROWSER-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" height="42" alt="Launch Live App" />
+<a href="https://chess-ebon-ten.vercel.app/">
+<img src="https://img.shields.io/badge/%E2%96%B6%20LAUNCH%20LIVE%20APP-chess--ebon--ten.vercel.app-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" height="44" alt="Launch Live App on Vercel" />
 </a>
 &nbsp;&nbsp;
-<a href="https://app.netlify.com/start/deploy?repository=https://github.com/YOUR-USERNAME/YOUR-REPO">
-<img src="https://img.shields.io/badge/DEPLOY%20TO-NETLIFY-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" height="42" alt="Deploy to Netlify" />
-</a>
-&nbsp;&nbsp;
-<a href="https://vercel.com/new/clone?repository-url=https://github.com/YOUR-USERNAME/YOUR-REPO">
-<img src="https://img.shields.io/badge/DEPLOY%20TO-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" height="42" alt="Deploy to Vercel" />
-</a>💡 Tip: Replace YOUR-LIVE-DEMO-URL.netlify.app and YOUR-USERNAME/YOUR-REPO above with your own live URL and GitHub repo link after pushing!</div>🧠 Why HumanPressureChess?Normal chess engines only tell you what a 3600-Elo supercomputer would play. They have no idea what a human actually plays with 8 seconds left on the clock, down a pawn, on a 3-game tilt streak in a Must-Win tiebreak.HumanPressureChess fuses a custom-trained neural network (PeakHumanNet v9.0 Sky), a 6,500-position empirical opening book mined from 61,759 real games, and live Stockfish MultiPV-8 + Lichess Cloud + Syzygy 7-piece Tablebase — all inside one self-contained HTML file with zero backend.✨ Live Features<table>
+<a href="https://vercel.com/new/clone?repository-url=https://github.com/vaibhavagarwal46/Chess-Human-Move-Predictor">
+<img src="https://img.shields.io/badge/DEPLOY%20YOUR%20OWN-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" height="44" alt="Deploy to Vercel" />
+</a></div>🧠 Why HumanPressureChess?Normal chess engines only tell you what a 3600-Elo supercomputer would play. They have no idea what a human actually plays with 8 seconds left on the clock, down a pawn, on a 3-game tilt streak in a Must-Win tiebreak.HumanPressureChess fuses a custom neural network (PeakHumanNet v9.0 Sky), a 6,500-position empirical opening book, and live Stockfish MultiPV-8 + Lichess Cloud + Syzygy 7-piece Tablebase — all running directly in your browser with zero backend at chess-ebon-ten.vercel.app.✨ Live Features<table>
 <tr>
 <td width="50%" valign="top">
 <h3>🎯 Human-Pressure Move Predictor</h3>
@@ -72,25 +70,26 @@ GM Arena Games       ██████████████████░�
 Chess.com Streams    ██████████████████░░  90.5%  (Top-1: 47.6%)
 Pure Human + 6.5k    ██████████████░░░░░░  69.9%  (Zero Stockfish!)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 ⚙️ System Architectureflowchart LR
     A[♟️ Live Board / PGN / Chess.com API] --> B[58-Dim Feature & Pressure Extractor]
     B --> C[🧠 PeakHumanNet v9.0 Sky\nResidual MLP 58→128→64+skip]
-    A --> D[📚 6,500-Pos Master Book\n61,759 Real Games]
+    A --> D[📚 6,500-Pos Master Book]
     A --> E[⚡ Hybrid Engine Stack\nLichess Cloud · Stockfish.js · Syzygy 7pc]
     C --> F[🎯 Win%-Loss Calibrated Fusion]
     D --> F
     E --> F
     F --> G[Top-5 Human Radar · Human Bot · Pro Game Review]
-🚀 Live Demo & 1-Click DeployThis app has zero backend and zero build step — index.html already embeds the full PeakHumanNet v9.0 Sky weights and 6,500-position opening book.Option 1: Netlify Drop (10 Seconds)Download or clone this repository.Drag and drop index.html (and netlify.toml) onto app.netlify.com/drop.Option 2: VercelImport this GitHub repository in vercel.com/new.Set Framework Preset to Other and click Deploy.Option 3: GitHub PagesPush index.html to your main branch.Go to Settings → Pages → Build and deployment → Branch: main / / (root) → Save.⌨️ Keyboard Shortcuts<details>
-<summary><b>Click to expand full Analysis & Game Review shortcuts</b></summary>KeyAction← / →Step backward / forward 1 ply (works in both Analysis & Game Review)Home / EndJump to starting position / latest moveAToggle Top-5 Human Move arrowsBToggle dashed Stockfish #1 best-move arrowDToggle Tactical Danger Radar (hanging pieces)TCycle 5 board themes (Emerald, Walnut, Slate, Marine, Obsidian)QToggle Guess-the-Human-Move Quiz ModeRight-ClickCancel queued premove in Bot Match mode</details>📂 Project Structurehuman-pressure-chess/
-├── index.html           # Complete self-contained web app (UI + Chess Engine + PeakHumanNet v9.0 Sky)
-├── model_weights.json   # Exported PeakHumanNet v9.0 Sky weights & 6,500-pos book (also embedded in index.html)
-├── netlify.toml         # Netlify static hosting config
-├── vercel.json          # Vercel static hosting config
-├── requirements.txt     # Python dependencies for local model retraining (optional)
-├── training/            # Full Python ML training, Stockfish calibration & audit pipeline (optional)
-└── README.md            # This file
+
+🚀 Live App & Vercel DeploymentTry it live right now: https://chess-ebon-ten.vercel.app/To deploy your own copy on Vercel (zero backend, zero build step):Import Chess-Human-Move-Predictor in vercel.com/new.Leave Framework Preset as Other and Build Command empty.Click Deploy — Vercel serves index.html instantly.⌨️ Keyboard Shortcuts<details>
+<summary><b>Click to expand full Analysis & Game Review shortcuts</b></summary>KeyAction← / →Step backward / forward 1 ply (works in both Analysis & Game Review)Home / EndJump to starting position / latest moveAToggle Top-5 Human Move arrowsBToggle dashed Stockfish #1 best-move arrowDToggle Tactical Danger Radar (hanging pieces)TCycle 5 board themes (Emerald, Walnut, Slate, Marine, Obsidian)QToggle Guess-the-Human-Move Quiz ModeRight-ClickCancel queued premove in Bot Match mode</details>📂 Project StructureChess-Human-Move-Predictor/
+├── index.html     # Complete self-contained web app (UI + Chess Engine + Embedded PeakHumanNet v9.0 Sky)
+├── vercel.json    # Vercel static hosting configuration
+├── banner.svg     # Animated 3D hero banner for GitHub
+└── README.md      # Project documentation
+
 📜 Open-Source Licenses & CreditsStockfish.js (stockfish.js@10.0.2 via CDN): GPL-3.0Tailwind CSS, Chart.js & Three.js (via CDN): MIT LicenseInter & JetBrains Mono Fonts: SIL Open Font LicenseLive Public APIs: Lichess Cloud Eval, Lichess Masters Explorer, Syzygy Tablebase & Chess.com Published Data API<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:10b981,100:020617&height=110&section=footer" width="100%" alt="Footer Wave" />
-<sub>Built with ♟️ & 🧠 — Star ⭐ this repo if you love chess AI!</sub>
+<a href="https://chess-ebon-ten.vercel.app/"><img src="https://img.shields.io/badge/%E2%99%9A%20PLAY%20NOW%20ON%20VERCEL-chess--ebon--ten.vercel.app-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Play Now on Vercel" /></a>
+<br /><br />
+<sub>Built with ♟️ & 🧠 — <a href="https://chess-ebon-ten.vercel.app/">Play Live on Vercel</a> · Star ⭐ this repo if you love chess</sub>
 </div>
